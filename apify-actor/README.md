@@ -1,6 +1,6 @@
-# Clerkfield: U.S. Business Verification & UCC Lien Search
+# Clerkfield: Secretary of State Business Search & UCC Lien Search (by business or lender)
 
-Verify U.S. businesses against **official state registries** and search **UCC liens** by business or by lender, with the source and data date on every result. This Actor is a thin client of the [Clerkfield](https://clerkfield.com) API: it doesn't scrape anything itself. Clerkfield reads each state's own business registry and UCC filing office and returns structured, verified results.
+Secretary of State business checks in **50 states and D.C.** and **UCC lien search** in **35 states and D.C.**: verify U.S. businesses against **official state registries** and search UCC liens by business or by lender, with the source and data date on every result. This Actor is a thin client of the [Clerkfield](https://clerkfield.com) API: it doesn't scrape anything itself. Clerkfield reads each state's own business registry and UCC filing office and returns structured, verified results.
 
 Built for merchant cash advance funders, lenders, brokers and fintech teams doing KYB (know your business).
 
@@ -11,6 +11,20 @@ Built for merchant cash advance funders, lenders, brokers and fintech teams doin
 - **Get coverage**: which states each check covers. No API key needed.
 
 Coverage differs by check and state; see [clerkfield.com/coverage](https://clerkfield.com/coverage). An uncovered state returns a clear "not covered" error instead of guessed data.
+
+## Examples
+
+### Secretary of State business entity search, 50 states and D.C.
+
+Choose *Verify businesses* and enter `[{"name": "DIY Automotive LLC", "state": "FL"}]`. Each row returns the Pass, Review or Fail verdict, the legal name, status, entity ID, formation date, registered agent and officers from the state's own registry.
+
+### UCC lien search by business name
+
+Choose *Search UCC liens*, set the state (for example `CT`), search by business and enter the debtor name. You get every filing against it, active, lapsed and terminated, with the lenders on active filings first.
+
+### UCC filings by lender (secured party)
+
+Choose *Search UCC liens*, set a state that supports lender search (Arkansas, Connecticut, Florida, New Mexico or Rhode Island), search by lender and enter the secured party's name. You get every filing that lender has made there.
 
 ## How to use it
 
@@ -44,6 +58,15 @@ The Actor is free to run (you pay only Apify's normal platform usage). Clerkfiel
 ## Data and limits
 
 The Actor sends the names and states you enter, and your API key, to `https://clerkfield.com` over HTTPS; nothing else. Clerkfield's handling of that data is in its [privacy policy](https://clerkfield.com/privacy) and [terms](https://clerkfield.com/terms). Clerkfield reports on businesses only and is not a consumer reporting agency: don't use results to decide an individual's eligibility for personal credit, employment, housing or insurance.
+
+## More
+
+- [Business verification API](https://clerkfield.com/api): Secretary of State business search in 50 states and D.C.
+- [UCC search API](https://clerkfield.com/ucc-search-api): UCC lien search by business name or secured party
+- [UCC lien search](https://clerkfield.com/ucc-lien-search): how lien search works, state by state
+- [MCP server](https://clerkfield.com/docs#mcp): setup for Claude and other AI assistants
+- [Business monitoring](https://clerkfield.com/business-monitoring): daily re-checks of funded businesses
+- [Guide: verify a business by API, Zapier or n8n](https://clerkfield.com/learn/verify-a-business-with-an-api)
 
 ## Support
 

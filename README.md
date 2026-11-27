@@ -1,6 +1,9 @@
 # Clerkfield MCP server
 
-Verify U.S. businesses against official state registries and search UCC liens, from Claude, Cursor, VS Code, Windsurf and any other [Model Context Protocol](https://modelcontextprotocol.io) client.
+[![Clerkfield MCP connector](https://glama.ai/mcp/connectors/com.clerkfield/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.clerkfield/mcp)
+[![clerkfield-mcp MCP server](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp)
+
+Secretary of State business registration checks and UCC lien search for U.S. businesses: verify a business against its official state registry and search UCC liens by business or lender, from Claude, Cursor, VS Code, Windsurf and any other [Model Context Protocol](https://modelcontextprotocol.io) client.
 
 [Clerkfield](https://clerkfield.com) reads each state's own business registry and UCC filing office, not a resold database, and returns every result with its official source and the date of the data. It's built for merchant cash advance funders, lenders and anyone doing KYB on U.S. businesses.
 
@@ -92,6 +95,15 @@ docker run -i --rm -e CLERKFIELD_API_KEY=YOUR_KEY clerkfield-mcp
 
 - API documentation: [clerkfield.com/docs](https://clerkfield.com/docs) · OpenAPI: [clerkfield.com/openapi.json](https://clerkfield.com/openapi.json)
 - Support: [hello@clerkfield.com](mailto:hello@clerkfield.com)
+
+## More
+
+- [Business verification API](https://clerkfield.com/api): Secretary of State business search in 50 states and D.C.
+- [UCC search API](https://clerkfield.com/ucc-search-api): UCC lien search by business name or secured party
+- [UCC lien search](https://clerkfield.com/ucc-lien-search): how lien search works, state by state
+- [MCP server](https://clerkfield.com/docs#mcp): setup for Claude and other AI assistants
+- [Business monitoring](https://clerkfield.com/business-monitoring): daily re-checks of funded businesses
+- [Guide: verify a business by API, Zapier or n8n](https://clerkfield.com/learn/verify-a-business-with-an-api)
 
 ## License
 

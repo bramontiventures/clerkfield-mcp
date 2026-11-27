@@ -2,19 +2,19 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.clerkfield/mcp",
   "title": "Clerkfield",
-  "description": "Verify U.S. businesses against state registries and search UCC liens by business or lender.",
+  "description": "Secretary of State business registration checks and UCC lien search for U.S. businesses.",
   "repository": {
     "url": "https://github.com/bramontiventures/clerkfield-mcp",
     "source": "github",
     "id": "1453011024"
   },
   "websiteUrl": "https://clerkfield.com/docs#mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "clerkfield-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         {

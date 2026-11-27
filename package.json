@@ -1,7 +1,7 @@
 {
   "name": "clerkfield-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for Clerkfield: verify U.S. businesses against official state registries and search UCC liens, from Claude, Cursor, VS Code and other AI assistants.",
+  "version": "1.0.1",
+  "description": "MCP server for Clerkfield: Secretary of State business registration checks and UCC lien search for U.S. businesses, from Claude, Cursor, VS Code and other AI assistants.",
   "mcpName": "com.clerkfield/mcp",
   "type": "module",
   "main": "index.js",

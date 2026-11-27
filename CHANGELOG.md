@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-11-27)
+
+- README and package description: Secretary of State business registration checks and UCC lien search; Glama badges; links to the API, UCC search API, MCP setup, business monitoring and the Zapier and n8n guide. No code changes.
+
 ## 1.0.0 (2026-11-10)
 
 - First release: `verify_business`, `search_liens` and `get_coverage` tools over stdio, backed by the Clerkfield REST API.

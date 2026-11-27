@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "clerkfield-business-verification",
-  "title": "Clerkfield: U.S. Business Verification & UCC Lien Search",
-  "description": "Verify U.S. businesses against official state registries (Pass, Review or Fail verdict) and search UCC liens by business or lender, with the source and date on every result.",
+  "title": "Clerkfield: Secretary of State Business Search & UCC Lien Search (by business or lender)",
+  "description": "Secretary of State business entity search in 50 states and D.C. (Pass, Review or Fail verdict) and UCC lien search by business or lender in 35 states and D.C., from official state records, with the source and date.",
   "version": "0.1",
   "buildTag": "latest",
   "input": "./input_schema.json",
