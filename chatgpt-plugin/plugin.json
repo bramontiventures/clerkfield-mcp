@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clerkfield",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Verify U.S. businesses against official state registries and check their UCC liens for stacking, with the source and date on every result.",
   "author": {
     "name": "Bramonti Ventures LLC",
@@ -67,7 +67,7 @@
               "description": "Check that an applicant is a listed officer",
               "prompt": "Is Eric Vonfricken listed as an officer of DIY Automotive LLC in Florida?",
               "tools_triggered": "verify_business",
-              "expected_behavior": "Confirms the name appears among the officers the state lists (Manager) and states this only checks the state's officer list, not identity."
+              "expected_behavior": "Confirms the name appears among the officers the state lists (Manager) and notes that Florida's free record names only some officers."
             },
             {
               "description": "Find active liens on a business",
@@ -79,7 +79,7 @@
               "description": "List filings made by a lender",
               "prompt": "List the UCC filings Pearl Capital has made in Florida and how many are still active.",
               "tools_triggered": "search_liens",
-              "expected_behavior": "Searches by secured party and reports about 72 filings, most lapsed or terminated, with the newest first and the count of active ones."
+              "expected_behavior": "Searches by secured party and reports 72 matching filings in Florida (the tool lists up to 50 of them), none of them active: nearly all have lapsed and a few were terminated."
             }
           ],
           "negative": [
@@ -97,7 +97,7 @@
             }
           ]
         },
-        "demo_recording_url": "https://youtu.be/jI7psRlphXU",
+        "demo_recording_url": "https://youtu.be/Hh6n622gQVc",
         "commerce": false,
         "commerce_description": "This plugin does not sell products or process payments."
       },
@@ -105,7 +105,7 @@
         "countries": [
           "US"
         ],
-        "release_notes": "Initial release: business verification against state registries, UCC lien search by business or lender, and coverage by state, through Clerkfield's remote MCP server with OAuth sign-in."
+        "release_notes": "Business verification against state registries, UCC lien search by business or lender, and coverage by state, through Clerkfield's remote MCP server with OAuth sign-in. Version 1.0.1 updates the demo recording and the review test cases; the tools are unchanged."
       }
     }
   }
