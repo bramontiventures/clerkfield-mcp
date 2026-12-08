@@ -99,6 +99,7 @@ The Actor sends the names and states you enter, and your API key, to `https://cl
 - [MCP server](https://clerkfield.com/docs#mcp): setup for Claude and other AI assistants
 - [Business monitoring](https://clerkfield.com/business-monitoring): daily re-checks of funded businesses
 - [Guide: verify a business by API, Zapier or n8n](https://clerkfield.com/learn/verify-a-business-with-an-api)
+- [How to search UCC filings by lender (secured party) with an API](https://dev.to/justtranscribe/how-to-search-ucc-filings-by-lender-secured-party-with-an-api-4hol) (dev.to)
 
 ## Support
 

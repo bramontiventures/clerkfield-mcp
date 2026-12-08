@@ -52,6 +52,7 @@ The Actor sends the state, the name you enter and your API key to `https://clerk
 - [UCC search API](https://clerkfield.com/ucc-search-api)
 - [UCC lien search, state by state](https://clerkfield.com/ucc-lien-search)
 - [How to check a merchant for MCA stacking](https://clerkfield.com/learn/how-to-spot-mca-stacking)
+- [How to search UCC filings by lender (secured party) with an API](https://dev.to/justtranscribe/how-to-search-ucc-filings-by-lender-secured-party-with-an-api-4hol) (dev.to)
 - [Secretary of State and UCC lien search in one Actor](https://apify.com/bramont_ventures/clerkfield)
 
 Support: hello@clerkfield.com · Made by Bramonti Ventures LLC.
