@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "secretary-of-state-business-search",
+  "title": "Secretary of State Business Entity Search (50 States + DC)",
+  "description": "Check U.S. businesses against their Secretary of State registry in 50 states and D.C.: legal name, status, formation date, registered agent and officers where the state lists them, with a Pass, Review or Fail verdict, the source and the date.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "./Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

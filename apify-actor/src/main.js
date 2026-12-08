@@ -22,7 +22,12 @@ function sourceOf(body) {
 
 await Actor.init();
 const input = (await Actor.getInput()) ?? {};
-const { operation = 'coverage', apiKey } = input;
+// The single-purpose Actors (UCC lien search, Secretary of State search) set CLERKFIELD_OPERATION in their Dockerfile.
+// Without a key they list coverage instead, so Apify's daily test run (no input) still succeeds.
+const FIXED = process.env.CLERKFIELD_OPERATION;
+const { apiKey } = input;
+const operation = FIXED ? (apiKey ? FIXED : 'coverage') : (input.operation ?? 'coverage');
+if (FIXED && !apiKey) log.info('No API key given, so this run lists coverage by state. Add a free key from https://clerkfield.com/app#profile to search.');
 
 if (operation !== 'coverage' && !apiKey) {
     await Actor.fail('Add your Clerkfield API key (create one free at https://clerkfield.com/app#profile).');

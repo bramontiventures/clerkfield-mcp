@@ -1,0 +1,44 @@
+{
+  "title": "UCC lien search input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "apiKey": {
+      "title": "Clerkfield API key",
+      "type": "string",
+      "description": "Your free Clerkfield API key (starts with cf_live_). Create one at https://clerkfield.com/app#profile. Without a key, the run lists which states each search covers.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "lienState": {
+      "title": "State",
+      "type": "string",
+      "description": "Two-letter state code whose UCC filing office to search, usually where the business was formed.",
+      "editor": "textfield",
+      "prefill": "FL"
+    },
+    "lienSearchBy": {
+      "title": "Search by",
+      "type": "string",
+      "description": "Filings against a business (debtor), for example to check for stacking, or every filing a lender (secured party) has made in the state. Lender search works in Arkansas, Connecticut, Florida, New Mexico and Rhode Island.",
+      "editor": "select",
+      "enum": ["debtor", "securedParty"],
+      "enumTitles": ["Business (debtor)", "Lender (secured party)"],
+      "default": "debtor"
+    },
+    "lienName": {
+      "title": "Business or lender name",
+      "type": "string",
+      "description": "The business's legal name (debtor search) or the lender's name (secured-party search).",
+      "editor": "textfield",
+      "prefill": "DIY Automotive LLC"
+    },
+    "includeInactive": {
+      "title": "Include lapsed and terminated filings",
+      "type": "boolean",
+      "description": "Lapsed and terminated filings show lending history. Turn off for active filings only.",
+      "default": true
+    }
+  },
+  "required": []
+}

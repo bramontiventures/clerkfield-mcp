@@ -1,6 +1,8 @@
-# Clerkfield: Secretary of State Business Search & UCC Lien Search (by business or lender)
+# Secretary of State Business Search & UCC Lien Search API (50 States + D.C.)
 
-Secretary of State business checks in **50 states and D.C.** and **UCC lien search** in **35 states and D.C.**: verify U.S. businesses against **official state registries** and search UCC liens by business or by lender, with the source and data date on every result. This Actor is a thin client of the [Clerkfield](https://clerkfield.com) API: it doesn't scrape anything itself. Clerkfield reads each state's own business registry and UCC filing office and returns structured, verified results.
+Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 35 states and D.C. (by lender in 5 of them). Returns Pass, Review or Fail.
+
+Every result carries the source and the date of the data. Full API: [clerkfield.com/ucc-search-api](https://clerkfield.com/ucc-search-api). This Actor is a thin client of the [Clerkfield](https://clerkfield.com) API: it doesn't scrape anything itself. Clerkfield reads each state's own business registry and UCC filing office and returns structured, verified results.
 
 Built for merchant cash advance funders, lenders, brokers and fintech teams doing KYB (know your business).
 
@@ -36,7 +38,15 @@ Choose *Search UCC liens*, set a state that supports lender search (Arkansas, Co
    - *Get coverage by state*: no other input needed.
 4. Run it. Each result is a row in the dataset (the **Overview** view shows the verdict or summary and the source), with the full API response in `result`.
 
-## Output example (verify)
+## Input and output example (Secretary of State business check)
+
+Input:
+
+```json
+{ "operation": "verifyBusiness", "apiKey": "cf_live_…", "businesses": [ { "name": "DIY Automotive LLC", "state": "FL", "owner": "Eric Vonfricken" } ] }
+```
+
+Output:
 
 ```json
 {
@@ -51,9 +61,31 @@ Choose *Search UCC liens*, set a state that supports lender search (Arkansas, Co
 
 `summary` joins the reasons behind the verdict; when everything checks out, only the owner confirmation (if you gave an owner) appears.
 
+## Input and output example (UCC lien search)
+
+Input:
+
+```json
+{ "operation": "searchLiens", "apiKey": "cf_live_…", "lienState": "FL", "lienSearchBy": "debtor", "lienName": "DIY Automotive LLC" }
+```
+
+Output (shortened):
+
+```json
+{
+  "operation": "searchLiens",
+  "input": { "state": "FL", "debtor": "DIY Automotive LLC" },
+  "summary": "2 filings (1 active, 1 lapsed, 0 terminated). Lenders on active filings: EXAMPLE FUNDING LLC.",
+  "source": "<the state's filing office> · data as of <date>",
+  "result": { "summary": { "total": 2, "active": 1 }, "filings": [ { "fileNumber": "…", "filedOn": "…", "lapseDate": "…", "securedParties": [ "…" ] } ] }
+}
+```
+
+The lender name and numbers above are placeholders; your run returns the state's real filings. More: [UCC search API](https://clerkfield.com/ucc-search-api).
+
 ## Pricing
 
-The Actor is free to run (you pay only Apify's normal platform usage). Clerkfield itself is free during its beta, and each check counts as usage on your Clerkfield account.
+The Actor is free to run (you pay only Apify's normal platform usage). Clerkfield itself is free during its beta; after the beta it will cost US$29.90 a month for unlimited searches, with 30 days' notice. Each check counts as usage on your Clerkfield account.
 
 ## Data and limits
 

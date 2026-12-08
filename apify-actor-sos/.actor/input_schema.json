@@ -1,0 +1,22 @@
+{
+  "title": "Secretary of State business search input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "apiKey": {
+      "title": "Clerkfield API key",
+      "type": "string",
+      "description": "Your free Clerkfield API key (starts with cf_live_). Create one at https://clerkfield.com/app#profile. Without a key, the run lists which states each check covers.",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "businesses": {
+      "title": "Businesses to check",
+      "type": "array",
+      "description": "One object per business: name (as the applicant gave it), state (two-letter state of formation), and optionally owner (checked against the officers the state lists) and minMonths (minimum months in business, default 6).",
+      "editor": "json",
+      "prefill": [{ "name": "DIY Automotive LLC", "state": "FL", "owner": "Eric Vonfricken" }]
+    }
+  },
+  "required": []
+}
