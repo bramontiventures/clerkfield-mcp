@@ -36,18 +36,17 @@ if (operation !== 'coverage' && !apiKey) {
 if (operation === 'coverage') {
     const { status, body } = await call('/v1/coverage');
     if (status !== 200) await Actor.fail(`Coverage request failed (HTTP ${status}).`);
-    for (const s of body) {
-        await Actor.pushData({
-            operation: 'coverage',
-            state: s.code,
-            name: s.name,
-            businessCheck: s.registry?.built === 'built',
-            lienSearch: s.lien?.built === 'built',
-            lenderSearch: s.lien?.built === 'built' && s.lien?.securedPartySearch === true,
-            numberLookup: s.id_lookup_available === true,
-            officers: s.people_listed === true,
-        });
-    }
+    // One write for all rows: 51 separate writes made Apify's dataset API time out once (8 Dec).
+    await Actor.pushData(body.map((s) => ({
+        operation: 'coverage',
+        state: s.code,
+        name: s.name,
+        businessCheck: s.registry?.built === 'built',
+        lienSearch: s.lien?.built === 'built',
+        lenderSearch: s.lien?.built === 'built' && s.lien?.securedPartySearch === true,
+        numberLookup: s.id_lookup_available === true,
+        officers: s.people_listed === true,
+    })));
     log.info(`Listed coverage for ${body.length} jurisdictions.`);
 }
 
