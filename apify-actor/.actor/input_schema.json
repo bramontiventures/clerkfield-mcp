@@ -24,7 +24,7 @@
       "type": "array",
       "description": "One object per business: name (as the applicant gave it), state (two-letter state of formation), and optionally owner (checked against the officers the state lists) and minMonths (minimum months in business, default 6).",
       "editor": "json",
-      "prefill": [{ "name": "DIY Automotive LLC", "state": "FL", "owner": "Eric Vonfricken" }]
+      "prefill": [{ "name": "DIY Automotive LLC", "state": "FL" }]
     },
     "lienState": {
       "title": "Lien search: state",
