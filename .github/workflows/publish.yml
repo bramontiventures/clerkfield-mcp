@@ -1,0 +1,43 @@
+# Publishes clerkfield-mcp to npm when a version tag is pushed (for example 1.0.2), with npm provenance.
+#
+# One-time setup (founder, on npmjs.com): clerkfield-mcp → Settings → Trusted Publisher → GitHub Actions,
+# owner bramontiventures, repository clerkfield-mcp, workflow publish.yml, environment blank. No NPM_TOKEN secret:
+# GitHub's OIDC token is used instead, the same as n8n-nodes-clerkfield.
+#
+# Release: bump "version" in package.json and add a CHANGELOG entry, commit, then `git tag 1.0.2 && git push origin 1.0.2`.
+# The tag must equal the package.json version, or the job stops before publishing.
+name: Publish
+
+on:
+  push:
+    tags:
+      - '*.*.*'
+
+jobs:
+  publish:
+    name: Publish to npm
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Check the tag matches package.json
+        run: |
+          v=$(node -p "require('./package.json').version")
+          if [ "$v" != "${GITHUB_REF_NAME}" ]; then echo "::error::tag ${GITHUB_REF_NAME} but package.json says $v"; exit 1; fi
+
+      - name: Test
+        run: npm test
+
+      - name: Publish
+        # npm >= 11.5.1 is needed for the Trusted Publishing (OIDC) exchange.
+        run: |
+          npm install -g npm@latest --silent
+          npm publish --provenance --access public

@@ -1,18 +1,46 @@
 {
   "name": "clerkfield-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Clerkfield: Secretary of State business registration checks and UCC lien search for U.S. businesses, from Claude, Cursor, VS Code and other AI assistants.",
   "mcpName": "com.clerkfield/mcp",
   "type": "module",
   "main": "index.js",
-  "bin": { "clerkfield-mcp": "index.js" },
-  "files": ["index.js", "README.md", "LICENSE", "CHANGELOG.md"],
-  "engines": { "node": ">=18.17" },
-  "scripts": { "test": "node --test", "start": "node index.js" },
-  "keywords": ["mcp", "model-context-protocol", "business-verification", "kyb", "ucc", "ucc-lien-search", "secretary-of-state", "merchant-cash-advance", "clerkfield"],
+  "bin": {
+    "clerkfield-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "business-verification",
+    "kyb",
+    "ucc",
+    "ucc-lien-search",
+    "secretary-of-state",
+    "merchant-cash-advance",
+    "clerkfield"
+  ],
   "homepage": "https://clerkfield.com/docs#mcp",
-  "repository": { "type": "git", "url": "git+https://github.com/bramontiventures/clerkfield-mcp.git" },
-  "bugs": { "url": "https://github.com/bramontiventures/clerkfield-mcp/issues", "email": "hello@clerkfield.com" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bramontiventures/clerkfield-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bramontiventures/clerkfield-mcp/issues",
+    "email": "hello@clerkfield.com"
+  },
   "author": "Bramonti Ventures LLC <hello@clerkfield.com> (https://clerkfield.com)",
   "license": "MIT",
   "dependencies": {
