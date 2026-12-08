@@ -5,11 +5,18 @@
     "overview": {
       "title": "Overview",
       "transformation": {
-        "fields": ["operation", "input", "verdict", "summary", "error", "source"]
+        "fields": ["state", "name", "businessCheck", "lienSearch", "lenderSearch", "numberLookup", "officers", "operation", "input", "verdict", "summary", "error", "source"]
       },
       "display": {
         "component": "table",
         "properties": {
+          "state": { "label": "State", "format": "text" },
+          "name": { "label": "State name", "format": "text" },
+          "businessCheck": { "label": "Business check", "format": "boolean" },
+          "lienSearch": { "label": "UCC by debtor", "format": "boolean" },
+          "lenderSearch": { "label": "UCC by lender", "format": "boolean" },
+          "numberLookup": { "label": "Number lookup", "format": "boolean" },
+          "officers": { "label": "Officers", "format": "boolean" },
           "operation": { "label": "Operation", "format": "text" },
           "input": { "label": "Input", "format": "object" },
           "verdict": { "label": "Verdict", "format": "text" },

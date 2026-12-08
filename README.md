@@ -3,7 +3,9 @@
 [![Clerkfield MCP connector](https://glama.ai/mcp/connectors/com.clerkfield/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.clerkfield/mcp)
 [![clerkfield-mcp MCP server](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp)
 
-Secretary of State business registration checks and UCC lien search for U.S. businesses: verify a business against its official state registry and search UCC liens by business or lender, from Claude, Cursor, VS Code, Windsurf and any other [Model Context Protocol](https://modelcontextprotocol.io) client.
+Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 35 states and D.C. (by lender in 5 of them). Returns Pass, Review or Fail. API documentation: [clerkfield.com/docs](https://clerkfield.com/docs).
+
+This MCP server brings those checks to Claude, Cursor, VS Code, Windsurf and any other [Model Context Protocol](https://modelcontextprotocol.io) client.
 
 [Clerkfield](https://clerkfield.com) reads each state's own business registry and UCC filing office, not a resold database, and returns every result with its official source and the date of the data. It's built for merchant cash advance funders, lenders and anyone doing KYB on U.S. businesses.
 
@@ -104,6 +106,7 @@ docker run -i --rm -e CLERKFIELD_API_KEY=YOUR_KEY clerkfield-mcp
 - [MCP server](https://clerkfield.com/docs#mcp): setup for Claude and other AI assistants
 - [Business monitoring](https://clerkfield.com/business-monitoring): daily re-checks of funded businesses
 - [Guide: verify a business by API, Zapier or n8n](https://clerkfield.com/learn/verify-a-business-with-an-api)
+- [Apify Actor](https://apify.com/bramont_ventures/clerkfield): run business checks and UCC lien searches in bulk on Apify
 
 ## License
 

@@ -44,6 +44,8 @@ if (operation === 'coverage') {
             businessCheck: s.registry?.built === 'built',
             lienSearch: s.lien?.built === 'built',
             lenderSearch: s.lien?.built === 'built' && s.lien?.securedPartySearch === true,
+            numberLookup: s.id_lookup_available === true,
+            officers: s.people_listed === true,
         });
     }
     log.info(`Listed coverage for ${body.length} jurisdictions.`);
