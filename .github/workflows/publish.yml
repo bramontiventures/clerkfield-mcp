@@ -33,6 +33,9 @@ jobs:
           v=$(node -p "require('./package.json').version")
           if [ "$v" != "${GITHUB_REF_NAME}" ]; then echo "::error::tag ${GITHUB_REF_NAME} but package.json says $v"; exit 1; fi
 
+      - name: Install dependencies
+        run: npm ci
+
       - name: Test
         run: npm test
 
