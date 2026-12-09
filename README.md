@@ -27,12 +27,33 @@ Create a free account at [clerkfield.com/app](https://clerkfield.com/app#signup)
 
 ## Option 1: remote server (no install)
 
-Point your client at `https://clerkfield.com/mcp` (Streamable HTTP) with the header `Authorization: Bearer <your key>`.
+Point your client at `https://clerkfield.com/mcp` (Streamable HTTP). Two ways to sign in:
+
+- **Your Clerkfield account (OAuth), no key needed.** Leave the `Authorization` header out. Clients that support MCP sign-in (Claude, VS Code, Cline and others) open the Clerkfield sign-in page the first time you use the server.
+- **An API key.** Send the header `Authorization: Bearer <your key>`. With a key set, the client skips the sign-in.
 
 **Claude Code**
 ```bash
 claude mcp add --transport http clerkfield https://clerkfield.com/mcp --header "Authorization: Bearer YOUR_KEY"
 ```
+
+**Claude Code, signing in instead of using a key**
+```bash
+claude mcp add --transport http clerkfield https://clerkfield.com/mcp
+```
+
+**Cline** (`cline_mcp_settings.json`). Set `type` to `streamableHttp`: without it Cline uses the older SSE transport and fails with a 405 error. Cline opens the Clerkfield sign-in on first use.
+```json
+{
+  "mcpServers": {
+    "clerkfield": {
+      "type": "streamableHttp",
+      "url": "https://clerkfield.com/mcp"
+    }
+  }
+}
+```
+To use an API key instead, add `"headers": { "Authorization": "Bearer YOUR_KEY" }` to the same entry.
 
 **Cursor / VS Code / Windsurf** (`mcp.json`)
 ```json
