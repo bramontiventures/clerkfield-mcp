@@ -2,7 +2,7 @@
   "actorSpecification": 1,
   "name": "clerkfield-business-verification",
   "title": "Secretary of State Business & UCC Lien Search (50 States + DC)",
-  "description": "Secretary of State business entity search in 50 states and D.C. (Pass, Review or Fail verdict) and UCC lien search by business name in 35 states and D.C. (by lender in 5), from official state records with the source and date. KYB for lenders and MCA funders.",
+  "description": "Secretary of State business entity search in 50 states and D.C. (Pass, Review or Fail verdict) and UCC lien search by business name in 38 states and D.C. (by lender in 6), from official state records with the source and date. KYB for lenders and MCA funders.",
   "version": "0.2",
   "buildTag": "latest",
   "input": "./input_schema.json",

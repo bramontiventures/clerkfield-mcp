@@ -20,7 +20,7 @@
     "lienSearchBy": {
       "title": "Search by",
       "type": "string",
-      "description": "Filings against a business (debtor), for example to check for stacking, or every filing a lender (secured party) has made in the state. Lender search works in Arkansas, Connecticut, Florida, New Mexico and Rhode Island.",
+      "description": "Filings against a business (debtor), for example to check for stacking, or every filing a lender (secured party) has made in the state. Lender search works in Arkansas, California, Connecticut, Florida, New Mexico and Rhode Island.",
       "editor": "select",
       "enum": ["debtor", "securedParty"],
       "enumTitles": ["Business (debtor)", "Lender (secured party)"],

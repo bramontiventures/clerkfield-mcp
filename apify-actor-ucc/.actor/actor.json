@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "ucc-lien-search",
-  "title": "UCC Lien Search by Debtor or Secured Party (35 States + DC)",
-  "description": "Search UCC financing statements by business (debtor) name in 35 states and D.C., or by secured party (lender) in 5, from official state filing offices: active, lapsed and terminated filings with lenders, dates, collateral and amendments.",
+  "title": "UCC Lien Search by Debtor or Secured Party (38 States + DC)",
+  "description": "Search UCC financing statements by business (debtor) name in 38 states and D.C., or by secured party (lender) in 6, from official state filing offices: active, lapsed and terminated filings with lenders, dates, collateral and amendments.",
   "version": "0.1",
   "buildTag": "latest",
   "input": "./input_schema.json",

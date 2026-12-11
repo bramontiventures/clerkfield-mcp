@@ -3,7 +3,7 @@
 [![Clerkfield MCP connector](https://glama.ai/mcp/connectors/com.clerkfield/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.clerkfield/mcp)
 [![clerkfield-mcp MCP server](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp)
 
-Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 35 states and D.C. (by lender in 5 of them). Returns Pass, Review or Fail. API documentation: [clerkfield.com/docs](https://clerkfield.com/docs).
+Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 38 states and D.C. (by lender in 6 of them). Returns Pass, Review or Fail. API documentation: [clerkfield.com/docs](https://clerkfield.com/docs).
 
 This MCP server brings those checks to Claude, Cursor, VS Code, Windsurf and any other [Model Context Protocol](https://modelcontextprotocol.io) client.
 

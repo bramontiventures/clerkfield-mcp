@@ -1,6 +1,6 @@
 # Secretary of State Business Search & UCC Lien Search API (50 States + D.C.)
 
-Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 35 states and D.C. (by lender in 5 of them). Returns Pass, Review or Fail.
+Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 38 states and D.C. (by lender in 6 of them). Returns Pass, Review or Fail.
 
 Every result carries the source and the date of the data. Full API: [clerkfield.com/ucc-search-api](https://clerkfield.com/ucc-search-api). This Actor is a thin client of the [Clerkfield](https://clerkfield.com) API: it doesn't scrape anything itself. Clerkfield reads each state's own business registry and UCC filing office and returns structured, verified results.
 
@@ -26,7 +26,7 @@ Choose *Search UCC liens*, set the state (for example `CT`), search by business 
 
 ### UCC filings by lender (secured party)
 
-Choose *Search UCC liens*, set a state that supports lender search (Arkansas, Connecticut, Florida, New Mexico or Rhode Island), search by lender and enter the secured party's name. You get every filing that lender has made there.
+Choose *Search UCC liens*, set a state that supports lender search (Arkansas, California, Connecticut, Florida, New Mexico or Rhode Island), search by lender and enter the secured party's name. You get every filing that lender has made there.
 
 ## How to use it
 

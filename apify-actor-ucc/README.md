@@ -1,6 +1,6 @@
-# UCC Lien Search by Debtor or Secured Party (35 States + D.C.)
+# UCC Lien Search by Debtor or Secured Party (38 States + D.C.)
 
-Search UCC liens by business (debtor) name in 35 states and D.C., or by secured party (the lender) in 5 of them, from each state's official filing office. See active, lapsed and terminated filings, the lenders on active ones, filing and lapse dates, collateral and later amendments.
+Search UCC liens by business (debtor) name in 38 states and D.C., or by secured party (the lender) in 6 of them, from each state's official filing office. See active, lapsed and terminated filings, the lenders on active ones, filing and lapse dates, collateral and later amendments.
 
 Built for merchant cash advance funders and lenders checking for stacking before they fund. This Actor is a thin client of the [Clerkfield](https://clerkfield.com) API: it doesn't scrape anything itself. The full API is at [clerkfield.com/ucc-search-api](https://clerkfield.com/ucc-search-api).
 
@@ -35,7 +35,7 @@ Output (shortened; the lender name and numbers are placeholders, your run return
 
 ## Coverage
 
-Search by business works in 35 states and D.C.; search by lender in Arkansas, Connecticut, Florida, New Mexico and Rhode Island. A state without lien search returns a clear "not covered" error, never an empty "no liens" answer. The live list: [clerkfield.com/coverage](https://clerkfield.com/coverage).
+Search by business works in 38 states and D.C.; search by lender in Arkansas, California, Connecticut, Florida, New Mexico and Rhode Island. A state without lien search returns a clear "not covered" error, never an empty "no liens" answer. The live list: [clerkfield.com/coverage](https://clerkfield.com/coverage).
 
 A clean search lowers the risk of stacking but doesn't rule it out: not every funder files, and filings take time to appear.
 
