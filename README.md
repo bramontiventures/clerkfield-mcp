@@ -2,6 +2,8 @@
 
 [![Clerkfield MCP connector](https://glama.ai/mcp/connectors/com.clerkfield/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.clerkfield/mcp)
 [![clerkfield-mcp MCP server](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bramontiventures/clerkfield-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bramontiventures-clerkfield-mcp-da2aaa0d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bramontiventures-clerkfield-mcp-da2aaa0d)
+
 
 Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 38 states and D.C. (by lender in 6 of them). Returns Pass, Review or Fail. API documentation: [clerkfield.com/docs](https://clerkfield.com/docs).
 
